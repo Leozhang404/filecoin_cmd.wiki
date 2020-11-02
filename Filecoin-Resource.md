@@ -1,15 +1,15 @@
 # 1. Filecoin 官方文档
 
- *     https://docs.filecoin.io/
- *     https://spec.filecoin.io/
+ *   https://docs.filecoin.io/
+ *   https://spec.filecoin.io/
 
 # 2. LibP2P
 
- *     https://simpleaswater.com/libp2p-guide/
+ *   https://simpleaswater.com/libp2p-guide/
    
 # 3. PowerGate资源
 
- *     https://github.com/textileio/powergate
- *     https://docs.textile.io/powergate/storageconfig/
+ *   https://github.com/textileio/powergate
+ *   https://docs.textile.io/powergate/storageconfig/
 
    ![](https://user-images.githubusercontent.com/6136245/86490337-6dbd5200-bd3d-11ea-9895-3689dd1c8a8f.png)

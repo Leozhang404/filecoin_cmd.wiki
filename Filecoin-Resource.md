@@ -11,4 +11,5 @@
 
  *    https://github.com/textileio/powergate
  *    https://docs.textile.io/powergate/storageconfig/
+
    ![](https://user-images.githubusercontent.com/6136245/86490337-6dbd5200-bd3d-11ea-9895-3689dd1c8a8f.png)

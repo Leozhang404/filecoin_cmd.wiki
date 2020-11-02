@@ -1,56 +1,58 @@
 
 Filecoin Lotus command
-# 1. lotus
+# 1.  lotus
 * **NAME** : lotus - Filecoin decentralized storage network client
 * **USAGE** : lotus [global options] command [command options] [arguments...]
 * **VERSION** : 1.1.2+git.d4cdc6d33
 * **COMMANDS**:
->   - daemon Start a lotus daemon process
->   - backup Create node metadata backup
->   - version Print version
->   - help, h Shows a list of commands or help for one command
-basic:
-send Send funds between accounts
-wallet Manage wallet
-client Make deals, store data, retrieve data
-msig Interact with a multisig wallet
-paych Manage payment channels
-developer:
-auth Manage RPC permissions
-mpool Manage message pool
-state Interact with and query filecoin chain state
-chain Interact with filecoin blockchain
-log Manage logging
-wait-api Wait for lotus api to come online
-fetch-params Fetch proving parameters
-network:
-net Manage P2P Network
-sync Inspect or interact with the chain syncer
-GLOBAL OPTIONS:
---help, -h show help (default: false)
---version, -v print the version (default: false)
-1.1 lotus daemon
-USAGE : lotus daemon command [command options] [arguments...]
-COMMANDS:
-stop Stop a running lotus daemon
-help, h Shows a list of commands or help for one command
-- 1 -
-lotus/lotus-miner command list(v1.1.2)
-OPTIONS:
---api value (default: "1234")
---genesis value genesis file to use for first node run
---bootstrap (default: true)
---import-chain value on first run, load chain from given file or url and validate
---import-snapshot value import chain state from a given chain export file or url
---halt-after-import halt the process after importing chain from file (default:
-false)
---pprof value specify name of file for writing cpu profile to
---profile value specify type of node
---manage-fdlimit manage open file limit (default: true)
---config value specify path of config file to use
---help, -h show help (default: false)
---version, -v print the version (default: false)
-1.2 lotus backup
+  - `daemon` Start a lotus daemon process
+  - `backup` Create node metadata backup
+  - `version` Print version
+  - `help`, h Shows a list of commands or help for one command
+* **basic**:
+  - `send` Send funds between accounts
+  - `wallet` Manage wallet
+  - `client` Make deals, store data, retrieve data
+  - `msig` Interact with a multisig wallet
+  - `paych` Manage payment channels
+* **developer**:
+  - `auth` Manage RPC permissions
+  - `mpool` Manage message pool
+  - `state` Interact with and query filecoin chain state
+  - `chain` Interact with filecoin blockchain
+  - `log` Manage logging
+  - `wait-api` Wait for lotus api to come online
+  - `fetch-params` Fetch proving parameters
+* **network**:
+  - `net` Manage P2P Network
+  - `sync` Inspect or interact with the chain syncer
+* **GLOBAL OPTIONS**:
+  - `--help`, -h show help (default: false)
+  - `--version`, -v print the version (default: false)
+
+## 1.1 lotus daemon
+
+* **USAGE** : lotus daemon command [command options] [arguments...]
+* **COMMANDS**:
+  - `stop` Stop a running lotus daemon
+  - `help`, h Shows a list of commands or help for one command
+
+* **OPTIONS**:
+  - `--api` value (default: "1234")
+  - `--genesis` value genesis file to use for first node run
+  - `--bootstrap` (default: true)
+  - `--import-chain` value on first run, load chain from given file or url and validate
+  - `--import-snapshot` value import chain state from a given chain export file or url
+  - `--halt-after-import` halt the process after importing chain from file (default:false)
+  - `--pprof` value specify name of file for writing cpu profile to
+  - `--profile` value specify type of node
+  - `--manage-fdlimit` manage open file limit (default: true)
+  - `--config` value specify path of config file to use
+  - `--help`, -h show help (default: false)
+  - `--version`, -v print the version (default: false)
+
+## 1.2 lotus backup
+
 NAME : lotus backup - Create node metadata backup
 USAGE : lotus backup [command options] [backup file path]
 DESCRIPTION:
@@ -63,60 +65,70 @@ this command must be within this base path
 OPTIONS:
 --offline create backup without the node running (default: false)
 --help, -h show help (default: false)
-1.3 lotus version
+
+## 1.3 lotus version
+
 NAME : lotus version - Print version
 USAGE : lotus version [command options] [arguments...]
 OPTIONS:
 --help, -h show help (default: false)
-1.4 lotus help, h
+
+## 1.4 lotus help, h
+
 NAME : - Shows a list of commands or help for one command
 USAGE : [command options] [command]
-- 2 -
-lotus/lotus-miner command list(v1.1.2)
 OPTIONS:
 --help, -h show help (default: false)
-1.5 lotus send
-NAME : lotus send - Send funds between accounts
-USAGE : lotus send [command options] [targetAddress] [amount]
-CATEGORY : basic
-OPTIONS:
---from value optionally specify the account to send funds from
---gas-premium value specify gas price to use in AttoFIL (default: "0")
---gas-feecap value specify gas fee cap to use in AttoFIL (default: "0")
---gas-limit value specify gas limit (default: 0)
---nonce value specify the nonce to use (default: -1)
---method value specify method to invoke (default: 0)
---params-json value specify invocation parameters in json
---params-hex value specify invocation parameters in hex
---help, -h show help (default: false)
-1.6 lotus wallet
-USAGE : lotus wallet command [command options] [arguments...]
-COMMANDS:
-new Generate a new key of the given type
-list List wallet address
-balance Get account balance
-export export keys
-import import keys
-default Get default wallet address
-set-default Set default wallet address
-sign sign a message
-verify verify the signature of a message
-delete Delete an account from the wallet
-help, h Shows a list of commands or help for one command
-OPTIONS:
---help, -h show help (default: false)
---version, -v print the version (default: false)
-1.6.1 lotus wallet new
+
+## 1.5 lotus send
+
+* **NAME** : lotus send - Send funds between accounts
+* **USAGE** : lotus send [command options] [targetAddress] [amount]
+* **CATEGORY** : basic
+* **OPTIONS**:
+  - --from value optionally specify the account to send funds from
+  - --gas-premium value specify gas price to use in AttoFIL (default: "0")
+  - --gas-feecap value specify gas fee cap to use in AttoFIL (default: "0")
+  - --gas-limit value specify gas limit (default: 0)
+  - --nonce value specify the nonce to use (default: -1)
+  - --method value specify method to invoke (default: 0)
+  - --params-json value specify invocation parameters in json
+  - --params-hex value specify invocation parameters in hex
+  - --help, -h show help (default: false)
+
+## 1.6 **lotus wallet**
+
+* **USAGE** : lotus wallet command [command options] [arguments...]
+* **COMMANDS**:
+   - `new` Generate a new key of the given type
+   - `list` List wallet address
+  * `balance` Get account balance
+* `export` export keys
+* `import` import keys
+* `default` Get default wallet address
+* `set-default` Set default wallet address
+* `sign` sign a message
+* `verify` verify the signature of a message
+* `delete` Delete an account from the wallet
+* `help`, h Shows a list of commands or help for one command
+* OPTIONS:
+* `--help`, -h show help (default: false)
+* `--version`, -v print the version (default: false)
+
+### 1.6.1 **lotus wallet new**
+
 USAGE : lotus wallet new [command options] [bls|secp256k1 (default secp256k1)]
-- 3 -
-lotus/lotus-miner command list(v1.1.2)
 OPTIONS:
 --help, -h show help (default: false)
-1.6.2 lotus wallet list
+
+### 1.6.2 **lotus wallet list**
+
 USAGE : lotus wallet list [command options] [arguments...]
 OPTIONS : --addr-only, -a Only print addresses (default: false)
 --help, -h show help (default: false)
-1.6.3 lotus wallet balance
+
+### **1.6.3 lotus wallet balance**
+
 NAME : lotus wallet list - List wallet address
 USAGE : lotus wallet list [command options] [arguments...]
 OPTIONS:
@@ -140,43 +152,57 @@ OPTIONS:
 --format value specify input format for key (default: "hex-lotus")
 --as-default import the given key as your new default key (default: false)
 --help, -h show help (default: false)
-1.6.6 louts wallet default
+
+### 1.6.6 louts wallet default
+
 NAME : lotus wallet default - Get default wallet address
-- 4 -
-lotus/lotus-miner command list(v1.1.2)
+
 USAGE: lotus wallet default [command options] [arguments...]
 OPTIONS:
 --help, -h show help (default: false)
-1.6.7 lotus wallet set-default
+
+### 1.6.7 lotus wallet set-default
+
 NAME : lotus wallet set-default - Set default wallet address
 USAGE : lotus wallet set-default [command options] [address]
 OPTIONS:
 --help, -h show help (default: false)
-1.6.8 lotus wallet sign
+
+### 1.6.8 lotus wallet sign
+
 NAME : lotus wallet sign - sign a message
 USAGE : lotus wallet sign [command options] <signing address> <hexMessage>
 OPTIONS:
 --help, -h show help (default: false)
-1.6.9 lotus wallet verify
+
+### 1.6.9 lotus wallet verify
+
 NAME : lotus wallet verify - verify the signature of a message
 USAGE : lotus wallet verify [command options] <signing address> <hexMessage>
 <signature>
 OPTIONS:
 --help, -h show help (default: false)
-1.6.10 lotus wallet delete
+
+### 1.6.10 lotus wallet delete
+
+
 NAME : lotus wallet delete - Delete an account from the wallet
 USAGE : lotus wallet delete [command options] <address>
 OPTIONS:
 --help, -h show help (default: false)
-1.6.11 lotus wallet help, h
+
+### 1.6.11 lotus wallet help, h
+
 NAME : lotus wallet help - Shows a list of commands or help for one command
 USAGE : lotus wallet help [command options] [command]
 OPTIONS:
 --help, -h show help (default: false)
-1.7 lotus client
+
+## 1.7 lotus client
+
 NAME : lotus client - Make deals, store data, retrieve data
-- 5 -
-lotus/lotus-miner command list(v1.1.2)
+
+
 USAGE : lotus client command [command options] [arguments...]
 COMMANDS:
 help, h Shows a list of commands or help for one command
@@ -201,7 +227,9 @@ restart-transfer Force restart a stalled data transfer
 OPTIONS:
 --help, -h show help (default: false)
 --version, -v print the version (default: false)
-1.7.1 lotus client import
+
+### 1.7.1 lotus client import
+
 NAME : lotus client import - Import data
 USAGE : lotus client import [command options] [inputPath]
 CATEGORY : data
@@ -209,7 +237,9 @@ OPTIONS:
 --car import from a car file instead of a regular file (default: false)
 --quiet, -q Output root CID only (default: false)
 --help, -h show help (default: false)
-1.7.2 lotus client drop
+
+### 1.7.2 lotus client drop
+
 NAME : lotus client drop - Remove import
 USAGE : lotus client drop [command options] [import ID...]
 CATEGORY : data
@@ -217,20 +247,26 @@ CATEGORY : data
 lotus/lotus-miner command list(v1.1.2)
 OPTIONS:
 --help, -h show help (default: false)
-1.7.3 lotus client local
+
+### 1.7.3 lotus client local
+
 NAME : lotus client local - List locally imported data
 USAGE : lotus client local [command options] [arguments...]
 CATEGORY : data
 OPTIONS:
 --help, -h show help (default: false)
-1.7.4 lotus client find
+
+### 1.7.4 lotus client find
+
 NAME : lotus client find - Find data in the network
 USAGE : lotus client find [command options] [dataCid]
 CATEGORY : retrieval
 OPTIONS:
 --pieceCid value require data to be retrieved from a specific Piece CID
 --help, -h show help (default: false)
-1.7.5 lotus client retrieve
+
+### 1.7.5 lotus client retrieve
+
 NAME : lotus client retrieve - Retrieve data from network
 USAGE : lotus client retrieve [command options] [dataCid outputPath]
 CATEGORY : retrieval
@@ -241,15 +277,16 @@ OPTIONS:
 --maxPrice value maximum price the client is willing to consider (default: 1 FIL)
 --pieceCid value require data to be retrieved from a specific Piece CID
 --help, -h show help (default: false)
-1.7.6 lotus client deal
+
+### 1.7.6 lotus client deal
+
 NAME : lotus client deal - Initialize storage deal with a miner
 USAGE : lotus client deal [command options] [dataCid miner price duration]
 CATEGORY : storage
 OPTIONS:
 --manual-piece-cid value manually specify piece commitment for data (dataCid
 must be to a car file)
-- 7 -
-lotus/lotus-miner command list(v1.1.2)
+
 --manual-piece-size value if manually specifying piece cid, used to specify size
 (dataCid must be to a car file) (default: 0)
 --from value specify address to fund the deal with
@@ -261,7 +298,9 @@ lotus/lotus-miner command list(v1.1.2)
 --provider-collateral value specify the requested provider collateral the miner
 should put up
 --help, -h show help (default: false)
-1.7.7 lotus client query-ask
+
+### 1.7.7 lotus client query-ask
+
 NAME : lotus client query-ask - Find a miners ask
 USAGE : lotus client query-ask [command options] [minerAddress]
 CATEGORY : storage
@@ -270,7 +309,9 @@ OPTIONS:
 --size value data size in bytes (default: 0)
 --duration value deal duration (default: 0)
 --help, -h show help (default: false)
-1.7.8 lotus client list-deals
+
+### 1.7.8 lotus client list-deals
+
 NAME : lotus client list-deals - List storage market deals
 USAGE : lotus client list-deals [command options] [arguments...]
 CATEGORY : storage
@@ -281,7 +322,9 @@ OPTIONS:
 --watch watch deal updates in real-time, rather than a one time list (default:
 false)
 --help, -h show help (default: false)
-1.7.9 lotus client commP
+
+### 1.7.9 lotus client commP
+
 NAME : lotus client commP - Calculate the piece-cid (commP) of a CAR file
 USAGE : lotus client commP [command options] [inputFile]
 - 8 -
@@ -289,20 +332,26 @@ lotus/lotus-miner command list(v1.1.2)
 CATEGORY : util
 OPTIONS:
 --help, -h show help (default: false)
-1.7.10 lotus client generate-car
+
+### 1.7.10 lotus client generate-car
+
 NAME : lotus client generate-car - Generate a car file from input
 USAGE : lotus client generate-car [command options] [inputPath outputPath]
 CATEGORY : util
 OPTIONS:
 --help, -h show help (default: false)
-1.7.11 lotus client info
+
+### 1.7.11 lotus client info
+
 NAME : lotus client info - Print storage market client information
 USAGE : lotus client info [command options] [arguments...]
 CATEGORY : util
 OPTIONS:
 --client value specify storage client address
 --help, -h show help (default: false)
-1.7.12 lotus client list-transfers
+
+### 1.7.12 lotus client list-transfers
+
 NAME : lotus client list-transfers - List ongoing data transfers for deals
 USAGE : lotus client list-transfers [command options] [arguments...]
 CATEGORY : util
@@ -312,7 +361,9 @@ OPTIONS:
 --watch watch deal updates in real-time, rather than a one time list (default:
 false)
 --help, -h show help (default: false)
-1.7.13 lotus client restart-transfer
+
+### 1.7.13 lotus client restart-transfer
+
 NAME : lotus client restart-transfer - Force restart a stalled data transfer
 USAGE : lotus client restart-transfer [command options] [arguments...]
 CATEGORY : util
@@ -320,29 +371,31 @@ OPTIONS:
 --peerid value narrow to transfer with specific peer
 --initiator specify only transfers where peer is/is not initiator (default: true)
 --help, -h show help (default: false)
-- 9 -
-lotus/lotus-miner command list(v1.1.2)
-1.8 lotus msig
-NAME : lotus msig - Interact with a multisig wallet
-USAGE : lotus msig command [command options] [arguments...]
-COMMANDS:
-create Create a new multisig wallet
-inspect Inspect a multisig wallet
-propose Propose a multisig transaction
-propose-remove Propose to remove a signer
-approve Approve a multisig message
-add-propose Propose to add a signer
-add-approve Approve a message to add a signer
-add-cancel Cancel a message to add a signer
-swap-propose Propose to swap signers
-swap-approve Approve a message to swap signers
-swap-cancel Cancel a message to swap signers
-lock-propose Propose to lock up some balance
-lock-approve Approve a message to lock up some balance
-lock-cancel Cancel a message to lock up some balance
-vested Gets the amount vested in an msig between two epochs
-propose-threshold Propose setting a different signing threshold on the account
-help, h Shows a list of commands or help for one command
+
+
+
+
+## 1.8 lotus msig
+**NAME** : lotus msig - Interact with a multisig wallet
+**USAGE** : lotus msig command [command options] [arguments...]
+**COMMANDS**:
+* * create Create a new multisig wallet
+* * inspect Inspect a multisig wallet
+* * propose Propose a multisig transaction
+* * propose-remove Propose to remove a signer
+* * approve Approve a multisig message
+* * add-propose Propose to add a signer
+* * add-approve Approve a message to add a signer
+* * add-cancel Cancel a message to add a signer
+* * swap-propose Propose to swap signers
+* * swap-approve Approve a message to swap signers
+* * swap-cancel Cancel a message to swap signers
+* * lock-propose Propose to lock up some balance
+* * lock-approve Approve a message to lock up some balance
+* * lock-cancel Cancel a message to lock up some balance
+* * vested Gets the amount vested in an msig between two epochs
+* * propose-threshold Propose setting a different signing threshold on the account
+* * help, h Shows a list of commands or help for one command
 OPTIONS:
 --confidence value number of block confirmations to wait for (default: 5)
 --help, -h show help (default: false)

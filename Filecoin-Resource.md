@@ -5,7 +5,7 @@
 
 2. LibP2P
 
-   https://simpleaswater.com/libp2p-guide/
+*      https://simpleaswater.com/libp2p-guide/
    
 3. PowerGate资源：
 

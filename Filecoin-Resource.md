@@ -17,3 +17,7 @@
 # 4. 矿工接单评价网站
 
  *   https://www.storage.codefi.network
+ *   https://1024file.com/
+
+# 5. 民间挖矿资料
+ *   http://www.r9it.com/20201020/getstart-for-filecoin-mainnet.html

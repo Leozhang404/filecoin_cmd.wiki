@@ -1,6 +1,7 @@
 # 1. Filecoin 官方文档
 
  *   https://docs.filecoin.io/
+     - [Multisig wallet](https://docs.filecoin.io/get-started/lotus/multisig/#create-a-multsig-wallet)
  *   https://spec.filecoin.io/
 
 # 2. LibP2P
